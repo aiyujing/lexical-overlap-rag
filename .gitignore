@@ -9,3 +9,9 @@ __pycache__/
 models/
 logs/
 backup_*/
+# 填表用的 Excel（CSV 为准，由 tools/ 下脚本生成）
+*.xlsx
+# 导出 Word 用的中间文件
+tools/reference.docx
+# 导出的 Word（由 tools/export_docx.py 从 md 生成）
+report/*.docx
