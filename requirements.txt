@@ -13,3 +13,5 @@ matplotlib==3.11.2
 gradio==6.31.0
 scipy==1.17.1
 statsmodels==0.15.0
+# 仅 tools/export_docx.py（导出 Word）需要，跑实验用不到；自带 pandoc
+pypandoc_binary==1.17
